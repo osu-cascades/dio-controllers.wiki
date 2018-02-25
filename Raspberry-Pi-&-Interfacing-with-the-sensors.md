@@ -64,16 +64,16 @@ $ sudo raspi-config
 ```
 Go to Advanced options
 
-![Advanced Options](setup/sample-code1.png "Step 1")
+![Advanced Options](https://github.com/osu-cascades/dio-controllers/blob/master/setup/sample-code1.png?raw=true)
 
 Select I2C
 
-![Select I2C](setup/sample-code2.png "Step 2")
+![Select I2C](https://github.com/osu-cascades/dio-controllers/blob/master/setup/sample-code2.png?raw=true)
 
 
 Select Yes
 
-![YES](setup/sample-code3.png "Step 3")
+![YES](https://github.com/osu-cascades/dio-controllers/blob/master/setup/sample-code3.png?raw=true)
 
 
 Select Ok and reboot the raspberry Pi once again.
