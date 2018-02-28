@@ -64,7 +64,7 @@ $ sudo raspi-config
 ```
 Go to Interfacing options
 
-![Advanced Options](https://github.com/osu-cascades/dio-controllers/blob/master/setup/1.png?raw=true)
+![Advanced Options](/dio-controllers/setup/1.PNG)
 
 Select I2C
 
