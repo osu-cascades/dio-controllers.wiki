@@ -68,19 +68,14 @@ Go to Interfacing options
 
 Select I2C
 
-![Select I2C](https://github.com/osu-cascades/dio-controllers/blob/master/setup/sample-code2.png?raw=true)
+![Select I2C](https://github.com/osu-cascades/dio-controllers/blob/master/setup/2.PNG?raw=true)
 
 
 Select Yes
 
-![YES](https://github.com/osu-cascades/dio-controllers/blob/master/setup/sample-code3.png?raw=true)
+![YES](https://github.com/osu-cascades/dio-controllers/blob/master/setup/3.PNG?raw=true)
 
-
-Select Ok and reboot the raspberry Pi once again.
-
-```
-$ sudo Reboot
-```
+Your Raspberry Pi can now interface with the sensor in I2C mode.
 
 ### Test Sensor Connection
 
@@ -91,6 +86,9 @@ $ sudo i2cdetect -y 1
 ```
 
 This will report information about each connected I2C device and should display that I2C address (0x61) is in use.
+
+![I2c bus in use](https://github.com/osu-cascades/dio-controllers/blob/master/setup/4.PNG?raw=true)
+
 Depending on the sensor you are using you will see a different I2C address in use. The pH sensor for example lists (0x63) as its I2C address, refer to the [documentation](https://www.atlas-scientific.com/_files/code/pi_sample_code.pdf) for your sensors specific address. Also note that the documentation lists the address in decimal format, so the pH sensors address is listed as "93" which translates to (0x63) in hexadecimal.
 
 Once you see your devices listed in the I2C bus, you are ready to test communication with the sensor.
@@ -103,11 +101,19 @@ $ sudo python i2c.py
 
 If you are not using i2C Mode and would like to use USB or UART go to the provided [HERE](https://www.atlas-scientific.com/_files/code/pi_sample_code.pdf)
 
-This will prompt you with some argument options. To test if your sensor is communicating enter
+This will prompt you with some argument options. 
+
+![Enter a command](https://github.com/osu-cascades/dio-controllers/blob/master/setup/5.PNG?raw=true)
+
+Notice, that in the above screenshot the address is set to 97 because the Dissolved Oxygen sensor was being used which defaults to address 0x61 or 97.
+
+To test if your sensor is communicating enter
 
 ```
 POLL,2.0
 ```
 This will set your sensor to take a reading every two seconds and print it to the terminal window.
+
+![Sensor successfully taking readings](https://github.com/osu-cascades/dio-controllers/blob/master/setup/6.PNG?raw=true)
 
 The sample code provided by Atlas Scientific has the sensors address set to 99 by default, you can change this address manually in the code or you can adjust the ad
