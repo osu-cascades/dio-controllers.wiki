@@ -62,9 +62,9 @@ Once those packages have finished installing, you need to re-open the Raspberry 
 ```
 $ sudo raspi-config
 ```
-Go to Advanced options
+Go to Interfacing options
 
-![Advanced Options](https://github.com/osu-cascades/dio-controllers/blob/master/setup/sample-code1.png?raw=true)
+![Advanced Options](https://github.com/osu-cascades/dio-controllers/blob/master/setup/1.png?raw=true)
 
 Select I2C
 
