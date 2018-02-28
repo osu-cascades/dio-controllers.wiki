@@ -1,1 +1,1 @@
-Welcome to the dio-controllers wiki!
+Checkout the navigation on the right to find the setup instructions.
